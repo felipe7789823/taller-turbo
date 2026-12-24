@@ -18,14 +18,17 @@ Windows 10/11 de 64 bits. Descomprimí y abrí `TallerTurbo.exe`. Sin instalar n
 |---|---|
 | ![](capturas/ruina.jpg) | ![](capturas/mecanico.jpg) |
 | ![](capturas/deportivo.jpg) | ![](capturas/picada.jpg) |
+| ![](capturas/carta.jpg) | ![](capturas/equipo.jpg) |
 
 ## English
-You start with a rusty shop, one lift and an old car of your own.
+Your uncle Cacho left you a rusty shop, one lift and a slow red car. He also left something behind the walls.
 
 - Take cars apart bolt by bolt: 12 kinds of jobs, from a mirror to a full engine
 - Renovate the shop in 5 stages. It gets cleaner, then 26 feet wider, twice
 - Hire a parts runner, a receptionist and two mechanics who fix cars on their own
 - Better shops bring better cars: 4x4s first, luxury sports cars later
+- **New in 0.3:** every renovation uncovers one of your uncle's letters, read in his own voice. They're all about the red car
+- **New in 0.3:** 26 missions with cash rewards, three running at a time
 - Put your earnings into your car and beat 5 rivals over 400 metres
 
 WASD move · mouse look · hold left click or E to work · right click to inspect a part · Ctrl crouch · Tab job sheet · Esc pause. Racing: W throttle, Space shift, Shift nitrous. If it runs slowly: Options > Graphics: medium or low.
@@ -33,12 +36,14 @@ WASD move · mouse look · hold left click or E to work · right click to inspec
 **Tell me where you got bored or stuck:** [open an issue](../../issues/new).
 
 ## Español
-Empezás con un taller oxidado, un elevador y un auto viejo tuyo.
+Tu tío Cacho te dejó un taller oxidado, un elevador y un auto rojo lento. También dejó algo atrás de las paredes.
 
 - Desarmás autos tornillo por tornillo: 12 tipos de trabajo, desde un espejo hasta un motor entero
 - Mejorás el taller en 5 obras. Primero queda limpio y después crece 8 metros, dos veces
 - Contratás a un cadete, una recepcionista y dos mecánicos que arreglan autos solos
 - Con mejor taller llegan mejores autos: primero camionetas 4x4, después deportivos de lujo
+- **Nuevo en la 0.3:** cada obra destapa una carta de tu tío, leída con su voz. Todas hablan del auto rojo
+- **Nuevo en la 0.3:** 26 misiones con premio en plata, de a tres a la vez
 - Ponés la plata en tu auto y le ganás a 5 rivales en 400 metros
 
 WASD moverte · mouse mirar · mantené clic o E para trabajar · clic derecho para revisar una pieza · Ctrl agacharte · Tab planilla · Esc pausa. En la picada: W acelera, Espacio pasa el cambio, Shift nitro. Si va lento: Opciones > Gráficos: medios o bajos.
